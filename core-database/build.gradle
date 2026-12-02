@@ -1,0 +1,28 @@
+plugins {
+    alias(libs.plugins.android.library)
+}
+
+android {
+    namespace 'com.socialapp.android.core.database'
+    compileSdk rootProject.ext.compileSdkVersion
+
+    defaultConfig {
+        minSdk rootProject.ext.minSdkVersion
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation project(':core-common')
+    implementation project(':core-model')
+
+    api libs.room.runtime
+    api libs.lifecycle.livedata
+    annotationProcessor libs.room.compiler
+
+    testImplementation libs.junit
+}

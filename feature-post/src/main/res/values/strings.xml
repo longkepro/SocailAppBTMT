@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="post_detail_title">Chi tiết bài viết</string>
+    <string name="post_follow">Theo dõi</string>
+    <string name="post_following">Đang theo dõi</string>
+    <string name="post_source_prefix">Nguồn: %1$s (Xem bài gốc)</string>
+    <string name="post_comments_header">Bình luận (%1$d)</string>
+    <string name="post_empty_comments">Chưa có bình luận nào. Hãy là người đầu tiên!</string>
+    <string name="post_load_more_comments">Tải thêm bình luận</string>
+    <string name="post_comment_hint">Viết bình luận…</string>
+    <string name="post_login_to_comment">Đăng nhập để bình luận…</string>
+    <string name="post_reply">Phản hồi</string>
+    <string name="post_replying_to">Đang phản hồi %1$s</string>
+    <string name="post_view_replies_count">Xem %1$d phản hồi</string>
+    <string name="post_loading_replies">Đang tải phản hồi…</string>
+    <string name="post_action_edit">Chỉnh sửa</string>
+    <string name="post_action_delete">Xóa</string>
+    <string name="post_action_report">Báo cáo</string>
+    <string name="post_edit_comment_title">Sửa bình luận</string>
+    <string name="post_delete_comment_title">Xóa bình luận?</string>
+    <string name="post_delete_post_title">Xóa bài viết?</string>
+    <string name="post_delete_confirm_message">Hành động này không thể hoàn tác.</string>
+    <string name="post_report_reason_hint">Nhập lý do báo cáo (tối thiểu 10 ký tự)</string>
+    <string name="post_report_min_length">Lý do báo cáo phải có ít nhất 10 ký tự.</string>
+    <string name="post_send_report">Gửi báo cáo</string>
+    <string name="post_cancel">Hủy</string>
+    <string name="post_save">Lưu</string>
+
+    <string name="post_create_title">Tạo bài viết</string>
+    <string name="post_edit_title">Chỉnh sửa bài viết</string>
+    <string name="post_title_hint">Tiêu đề bài viết</string>
+    <string name="post_category_hint">Chuyên mục</string>
+    <string name="post_content_hint">Nội dung bài viết…</string>
+    <string name="post_pick_thumbnail">Chọn ảnh bìa</string>
+    <string name="post_clear_thumbnail">Bỏ ảnh bìa</string>
+    <string name="post_add_inline_image">Thêm ảnh nội dung</string>
+    <string name="post_clear_inline_images">Xóa ảnh đính kèm</string>
+    <string name="post_inline_images_count">Đã đính kèm %1$d ảnh vào bài viết</string>
+    <string name="post_image_added">Đã tải ảnh lên thành công!</string>
+    <string name="post_submit_publish">Đăng bài</string>
+    <string name="post_error_title_required">Vui lòng nhập tiêu đề.</string>
+    <string name="post_error_title_max">Tiêu đề tối đa 255 ký tự.</string>
+    <string name="post_error_category_required">Vui lòng chọn chuyên mục.</string>
+    <string name="post_error_content_required">Vui lòng nhập nội dung bài viết.</string>
+    <string name="post_create_success">Đã đăng bài viết thành công!</string>
+    <string name="post_update_success">Đã cập nhật bài viết!</string>
+</resources>

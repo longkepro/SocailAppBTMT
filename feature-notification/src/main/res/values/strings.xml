@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notif_title">Thông báo</string>
+    <string name="notif_mark_all_read">Đọc tất cả</string>
+    <string name="notif_guest_message">Đăng nhập để nhận thông báo bình luận, bình chọn và người theo dõi mới.</string>
+    <string name="notif_go_to_login">Đăng nhập</string>
+    <string name="notif_empty">Chưa có thông báo nào.</string>
+</resources>

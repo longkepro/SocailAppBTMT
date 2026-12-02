@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SocialApp</string>
+    <string name="nav_feed">Bảng tin</string>
+    <string name="nav_chat">Tin nhắn</string>
+    <string name="nav_notifications">Thông báo</string>
+    <string name="nav_profile">Cá nhân</string>
+    <string name="verify_email_banner_message">Email của bạn chưa được xác thực. Hãy xác thực để nhắn tin và đăng bài.</string>
+    <string name="verify_email_resend">Gửi lại email</string>
+    <string name="verify_email_recheck">Đã xác thực</string>
+    <string name="verify_email_done">Email đã được xác thực thành công!</string>
+    <string name="verify_email_still_pending">Email vẫn chưa được xác thực. Vui lòng kiểm tra hộp thư.</string>
+    <string name="session_expired_message">Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.</string>
+    <string name="action_logout">Đăng xuất</string>
+    <string name="action_login">Đăng nhập</string>
+</resources>

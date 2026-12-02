@@ -1,0 +1,31 @@
+plugins {
+    alias(libs.plugins.android.library)
+}
+
+android {
+    namespace 'com.socialapp.android.core.data'
+    compileSdk rootProject.ext.compileSdkVersion
+
+    defaultConfig {
+        minSdk rootProject.ext.minSdkVersion
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation project(':core-common')
+    implementation project(':core-model')
+    api project(':core-network')
+    implementation project(':core-database')
+    api project(':core-realtime')
+
+    api libs.lifecycle.livedata
+
+    testImplementation libs.junit
+    testImplementation libs.mockito.core
+    testImplementation libs.arch.core.testing
+}

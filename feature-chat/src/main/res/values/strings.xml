@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_title">Tin nhắn</string>
+    <string name="chat_search">Tìm người dùng để nhắn tin</string>
+    <string name="chat_guest_message">Đăng nhập để nhắn tin trực tiếp với bạn bè và thành viên khác.</string>
+    <string name="chat_go_to_login">Đăng nhập</string>
+    <string name="chat_unverified_message">Email của bạn chưa được xác thực. Vui lòng xác thực email để sử dụng chức năng chat.</string>
+    <string name="chat_resend_verify">Gửi lại email</string>
+    <string name="chat_recheck_verify">Tôi đã xác thực</string>
+    <string name="chat_empty">Chưa có cuộc trò chuyện nào.</string>
+    <string name="chat_room_default_title">Trò chuyện</string>
+    <string name="chat_status_online">Đang hoạt động</string>
+    <string name="chat_status_typing">Đang nhập…</string>
+    <string name="chat_input_hint">Nhập tin nhắn…</string>
+    <string name="chat_new_messages_down">Tin nhắn mới ↓</string>
+    <string name="chat_remove_image">Xóa</string>
+    <string name="chat_close">Đóng</string>
+</resources>

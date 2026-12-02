@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auth_login_title">Đăng nhập</string>
+    <string name="auth_login_subtitle">Kết nối cộng đồng và cập nhật tin tức mỗi ngày</string>
+    <string name="auth_email_hint">Email</string>
+    <string name="auth_password_hint">Mật khẩu</string>
+    <string name="auth_name_hint">Tên hiển thị</string>
+    <string name="auth_confirm_password_hint">Xác nhận mật khẩu</string>
+    <string name="auth_forgot_password">Quên mật khẩu?</string>
+    <string name="auth_no_account_register">Chưa có tài khoản? Đăng ký ngay</string>
+    <string name="auth_continue_guest">Xem bảng tin với tư cách khách</string>
+    <string name="auth_register_title">Tạo tài khoản</string>
+    <string name="auth_register_button">Đăng ký</string>
+    <string name="auth_already_have_account">Đã có tài khoản? Quay lại đăng nhập</string>
+    <string name="auth_register_verify_hint">Đăng ký thành công! Vui lòng kiểm tra email để xác thực tài khoản.</string>
+    <string name="auth_forgot_title">Khôi phục mật khẩu</string>
+    <string name="auth_send_reset_link">Gửi mã khôi phục về Email</string>
+    <string name="auth_already_have_token">Đã có mã khôi phục? Nhập mật khẩu mới</string>
+    <string name="auth_token_hint">Mã khôi phục (Token)</string>
+    <string name="auth_new_password_hint">Mật khẩu mới</string>
+    <string name="auth_reset_password_button">Đặt lại mật khẩu</string>
+    <string name="auth_reset_link_sent">Đã gửi hướng dẫn khôi phục tới email của bạn.</string>
+    <string name="auth_reset_success">Đặt lại mật khẩu thành công. Vui lòng đăng nhập.</string>
+</resources>

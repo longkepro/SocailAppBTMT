@@ -1,0 +1,40 @@
+plugins {
+    alias(libs.plugins.android.library)
+}
+
+android {
+    namespace 'com.socialapp.android.core.ui'
+    compileSdk rootProject.ext.compileSdkVersion
+
+    defaultConfig {
+        minSdk rootProject.ext.minSdkVersion
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation project(':core-common')
+    implementation project(':core-model')
+
+    api libs.appcompat
+    api libs.material
+    api libs.constraintlayout
+    api libs.recyclerview
+    api libs.swiperefreshlayout
+    api libs.activity
+    api libs.fragment
+    api libs.lifecycle.viewmodel
+    api libs.lifecycle.livedata
+    api libs.glide
+    annotationProcessor libs.glide.compiler
+
+    testImplementation libs.junit
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feed_title">Bảng tin</string>
+    <string name="feed_search">Tìm kiếm</string>
+    <string name="feed_filter_all">Tất cả</string>
+    <string name="feed_filter_following">Đang theo dõi</string>
+    <string name="feed_sort_newest">Mới nhất</string>
+    <string name="feed_sort_hot">Nổi bật</string>
+    <string name="feed_all_categories">Tất cả chuyên mục</string>
+    <string name="feed_empty">Chưa có bài viết nào.</string>
+    <string name="feed_login_required">Vui lòng đăng nhập để sử dụng tính năng này.</string>
+    <string name="feed_create_post">Đăng bài mới</string>
+    <string name="feed_sponsored">Tài trợ</string>
+    <string name="search_title">Tìm kiếm</string>
+    <string name="search_hint">Tìm bài viết hoặc người dùng…</string>
+    <string name="search_tab_posts">Bài viết</string>
+    <string name="search_tab_users">Người dùng</string>
+    <string name="search_hint_empty">Nhập từ khóa để bắt đầu tìm kiếm</string>
+    <string name="search_no_results">Không tìm thấy kết quả phù hợp</string>
+</resources>

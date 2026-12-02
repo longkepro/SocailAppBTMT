@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_title">Cá nhân</string>
+    <string name="profile_guest_message">Đăng nhập để xem trang cá nhân, bài viết đã đăng và quản lý tài khoản.</string>
+    <string name="profile_go_to_login">Đăng nhập</string>
+    <string name="profile_posts_label">Bài viết</string>
+    <string name="profile_followers_label">Người theo dõi</string>
+    <string name="profile_following_label">Đang theo dõi</string>
+    <string name="profile_joined_at">Tham gia: %1$s</string>
+    <string name="profile_edit">Chỉnh sửa hồ sơ</string>
+    <string name="profile_logout">Đăng xuất</string>
+    <string name="profile_logout_confirm">Bạn có chắc muốn đăng xuất khỏi thiết bị này?</string>
+    <string name="profile_posts_section">Bài viết đã đăng</string>
+    <string name="profile_empty_posts">Chưa có bài viết nào.</string>
+    <string name="profile_load_more_posts">Xem thêm bài viết</string>
+    <string name="profile_post_stats">Điểm: %1$d • Bình luận: %2$d</string>
+
+    <string name="profile_follow_btn">Theo dõi</string>
+    <string name="profile_following_btn">Đang theo dõi</string>
+    <string name="profile_message_btn">Nhắn tin</string>
+    <string name="profile_login_required">Vui lòng đăng nhập để nhắn tin.</string>
+    <string name="profile_report_user">Báo cáo người dùng</string>
+    <string name="profile_report_hint">Lý do báo cáo (tối thiểu 10 ký tự)</string>
+    <string name="profile_report_min_length">Lý do báo cáo phải có ít nhất 10 ký tự.</string>
+    <string name="profile_send_report">Gửi báo cáo</string>
+    <string name="profile_cancel">Hủy</string>
+
+    <string name="profile_followers_title">Người theo dõi</string>
+    <string name="profile_following_title">Đang theo dõi</string>
+    <string name="profile_follow_list_empty">Danh sách đang trống.</string>
+
+    <string name="profile_edit_title">Chỉnh sửa hồ sơ</string>
+    <string name="profile_change_cover">Đổi ảnh bìa</string>
+    <string name="profile_change_avatar">Đổi ảnh đại diện</string>
+    <string name="profile_name_hint">Tên hiển thị</string>
+    <string name="profile_save_name">Lưu tên hiển thị</string>
+    <string name="profile_change_password_section">Đổi mật khẩu</string>
+    <string name="profile_current_pwd_hint">Mật khẩu hiện tại</string>
+    <string name="profile_new_pwd_hint">Mật khẩu mới</string>
+    <string name="profile_confirm_pwd_hint">Xác nhận mật khẩu mới</string>
+    <string name="profile_update_pwd_btn">Cập nhật mật khẩu</string>
+    <string name="profile_danger_zone">Vùng nguy hiểm</string>
+    <string name="profile_delete_account_btn">Xóa tài khoản</string>
+    <string name="profile_delete_account_title">Xóa vĩnh viễn tài khoản?</string>
+    <string name="profile_delete_account_message">Tất cả bài viết, bình luận và tin nhắn của bạn sẽ không thể khôi phục.</string>
+    <string name="profile_avatar_updated">Đã cập nhật ảnh đại diện!</string>
+    <string name="profile_cover_updated">Đã cập nhật ảnh bìa!</string>
+    <string name="profile_name_updated">Đã cập nhật tên hiển thị!</string>
+    <string name="profile_pwd_updated">Đã cập nhật mật khẩu!</string>
+    <string name="profile_account_deleted">Tài khoản đã được xóa.</string>
+    <string name="profile_error_name_length">Tên phải từ 2 đến 50 ký tự.</string>
+    <string name="profile_error_current_pwd">Vui lòng nhập mật khẩu hiện tại.</string>
+    <string name="profile_error_new_pwd_length">Mật khẩu mới phải có ít nhất 8 ký tự.</string>
+    <string name="profile_error_pwd_mismatch">Mật khẩu xác nhận không khớp.</string>
+</resources>
